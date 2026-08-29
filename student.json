@@ -1,0 +1,28 @@
+[
+    {
+        "name": "Rahul Sharma",
+        "roll_no": "101",
+        "branch": "IT",
+        "semester": "3",
+        "marks": {
+            "Python": 85.0,
+            "Mathematics": 78.0,
+            "DBMS": 82.0,
+            "Operating System": 80.0,
+            "English": 88.0
+        }
+    },
+    {
+        "name": "Priya Verma",
+        "roll_no": "102",
+        "branch": "CSE",
+        "semester": "3",
+        "marks": {
+            "Python": 91.0,
+            "Mathematics": 86.0,
+            "DBMS": 89.0,
+            "Operating System": 84.0,
+            "English": 90.0
+        }
+    }
+]
